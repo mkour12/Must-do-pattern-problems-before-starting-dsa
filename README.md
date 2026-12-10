@@ -1,2 +1,3 @@
 # Must-do-pattern-problems-before-starting-dsa
-Solutions to 22 loop patterns
+A collection of 22 essential loop-based problems solved in Java to strengthen programming fundamentals before starting DSA.
+Language Used: Java
